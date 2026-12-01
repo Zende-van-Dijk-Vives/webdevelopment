@@ -1,0 +1,109 @@
+body{
+    width: 95%;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    height: 200px;
+    background-image: url("../images/bgsky3.jpg");
+    background-size: cover;
+    text-align: center;
+    color: darkblue;
+    position: relative;
+}
+
+.firstTitle{
+    font-size: 300%;
+    font-weight: bold;
+    font-style: italic;
+}
+.secondTitle{
+    font-size: 240%;
+    font-weight: bold;
+}
+
+header > img{
+    position: absolute;
+    bottom: 60px;
+    right: 250px;
+}
+
+.news{
+    width: 25%;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+    float: right;
+    margin-left: 10px;
+
+}
+.news > h1,
+.news > h2,
+.news > h3{
+    color: white;
+    background-color: blue;
+    text-align: center;
+    font-size: 120%;
+}
+.news > p{
+    color: #666666;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+main{
+    width: 75%;
+}
+main > section{
+    background-color: white;
+    color: black;
+    text-align: justify;
+}
+main > section span{
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+main > section p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 30px;
+}
+
+#logo{
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+main > .gallery{
+    background-color: #999999;
+}
+main > .gallery .foto{
+    margin: 20px;
+    background-color: white;
+    display: inline-block;
+    border: 2px dotted #999999;
+}
+main > .gallery .foto img{
+    margin: 10px;
+}
+
+.bottom{
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+}
+.bottom .block{
+    margin-left: 120px;
+    display: inline-block;
+}
+.bottom a:hover{
+    color: red;
+}
+
+footer{
+    text-align: center;
+    background-color: white;
+    color: black;
+}

@@ -1,14 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="44ebd1d3-46ab-40b7-838c-ada84a042280" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../Demonstratie DOM Tree/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Demonstratie DOM Tree/.idea/Demonstratie DOM Tree.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Demonstratie DOM Tree/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Demonstratie DOM Tree/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Personal homepage assignment(STYLEd)/.idea/Personal homepage assignment.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Personal homepage assignment(STYLEd)/Style.css" afterDir="false" />
-    </list>
+    <list default="true" id="44ebd1d3-46ab-40b7-838c-ada84a042280" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -25,10 +18,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3L63GTZ5UFJ9gQqZXw8dRJbpi5W" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -38,7 +31,12 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "JavaScript Debug.index.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
     "list.type.of.created.stylesheet": "CSS"
   }
 }]]></component>
@@ -57,6 +55,7 @@
       <option name="presentableId" value="Default" />
       <updated>1792760594759</updated>
       <workItem from="1792760595755" duration="1133000" />
+      <workItem from="1793365456379" duration="788000" />
     </task>
     <servers />
   </component>

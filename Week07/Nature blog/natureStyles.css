@@ -1,0 +1,42 @@
+html {
+    font-family: "Verdana";
+    margin-left: auto;
+    margin-right: auto;
+    width: 95%;
+}
+
+.articles{
+    background-color: #eeeeee;
+}
+
+article > header {
+    padding-top: 25px;
+    padding-bottom: 5px;
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: large;
+    color: #444444;
+}
+
+article{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+nav{
+    background-color: dimgrey;
+    color: black;
+    font-weight: bold;
+}
+
+nav > a{
+    color:limegreen;
+    text-decoration: none;
+}
+
+.natureHeader{
+    background-image: url("header.jpg");
+    color: white;
+    height: 100px;
+    background-size: cover;
+}

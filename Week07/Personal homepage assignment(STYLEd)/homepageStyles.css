@@ -1,0 +1,43 @@
+html{
+    font-family: Verdana;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    padding-bottom: 50px;
+    background-color: aliceblue;
+}
+
+h1,
+h2,
+h3,
+h4{
+    margin-top: 2px;
+    margin-bottom: 1px;
+}
+
+a{
+    text-decoration: none;
+    font-family: arial;
+    color: steelblue;
+    background-color: lightgrey;
+    letter-spacing: 10px;
+}
+
+article > p{
+    text-decoration: underline;
+}
+
+.datagrid table { border-collapse: collapse; text-align: left; width: 100%; }
+.datagrid {font: normal 12px/150% Verdana, Arial, Helvetica, sans-serif; background: #fff; overflow: hidden; -webkit-border-radius: 11px; -moz-border-radius: 11px; border-radius: 11px; }
+.datagrid table td,
+.datagrid table th { padding: 12px 0px; }
+.datagrid table thead th {background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #36752D), color-stop(1, #275420) );background:-moz-linear-gradient( center top, #36752D 5%, #275420 100% );filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#36752D', endColorstr='#275420');background-color:#36752D; color:#FFFFFF; font-size: 16px; font-weight: bold; border-left: 1px solid #36752D; }
+.datagrid table thead th:first-child { border: none; }
+.datagrid table tbody td { color: #275420; border-left: 1px solid #C6FFC2;font-size: 13px;font-weight: normal; }
+.datagrid table tbody .alt td { background: #DFFFDE; color: #275420; }
+.datagrid table tbody .unknown { background: pink; color: red; }
+.datagrid table tbody td:first-child { border-left: none; }
+.datagrid table tbody tr:last-child td { border-bottom: none; }

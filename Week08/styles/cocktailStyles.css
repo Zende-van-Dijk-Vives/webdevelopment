@@ -1,0 +1,82 @@
+html{
+    font-family: verdana;
+    font-size: 1.2em;
+    width: 95%;
+    align-items: center;
+}
+
+h1,
+h2{
+    color: #007e7e;
+}
+
+h1{
+    font-size: 150%;
+}
+
+h2{
+    font-size: 130%;
+}
+
+header:has(#imgHeader){
+    text-align: center;
+}
+
+#imgHeader{
+    width: 30%;
+    display: inline;
+}
+
+#elixirs{
+    width: 30%;
+    float: right;
+    padding-left: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+#elixirs > h1{
+    color: darkslateblue;
+}
+#elixirs > h2{
+    color: darkmagenta;
+}
+#elixirs  a:hover{
+    background-color: saddlebrown;
+}
+
+#content{
+    width: 70%;
+    float: left;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+#content a{
+    color: black;
+}
+
+.color{
+    background-color: #a7cece;
+    margin: 30px;
+}
+.color > img{
+    float: left;
+    width: 75px;
+    margin-bottom: 25px;
+}
+#guarantee{
+    color: #444444;
+    padding: 20px;
+}
+
+.cd{
+    font-style: italic;
+}
+.artist{
+    font-weight: bold;
+}
+
+footer{
+    clear: both;
+    font-size: 50%;
+}
+

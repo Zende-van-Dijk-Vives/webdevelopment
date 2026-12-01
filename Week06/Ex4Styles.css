@@ -1,0 +1,28 @@
+body{
+    font-family: Verdana;
+    font-size: 1.1em;
+    background: silver;
+    color: midnightblue;
+}
+
+h1{
+    font-variant: small-caps;
+    background: orangered;
+}
+
+a{
+    background-image: url("https://cdn-icons-png.flaticon.com/512/6678/6678539.png");
+    background-position: left;
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding-left: 20px;
+}
+
+a:hover{
+    border: 3px dashed goldenrod;
+}
+
+.stippeltjesrand{
+    border: 10px dotted gold;
+}
+

@@ -1,0 +1,46 @@
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.tableHead{
+    text-align: center;
+    font-weight: bold;
+    background: slategrey;
+}
+
+.tableBody > td{
+    border: 1px dotted black;
+}
+
+.daysOfTheWeek > td{
+    border: 1px dotted black;
+    background-color: darkslateblue;
+    color: lavender;
+    font-weight: bold;
+}
+
+tr{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.tableBody > td:last-child,
+.tableBody > td:first-child{
+    background-color: pink;
+}
+
+#holidays{
+    background-color: indianred;
+}
+
+#outOfMonth{
+    background-color: darkgrey;
+    color: grey;
+}
+
+#specialDays{
+    color: blue;
+    text-decoration: underline;
+}
