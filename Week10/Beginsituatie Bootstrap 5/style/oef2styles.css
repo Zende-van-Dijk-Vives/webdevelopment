@@ -1,0 +1,10 @@
+div.odd{
+    background-color: darkgray;
+}
+div.even{
+    background-color: dimgrey;
+}
+div.row{
+    height: 50vh;
+}
+
